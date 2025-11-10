@@ -3,7 +3,6 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/electronics-store/',
   optimizeDeps: {
     include: ['zustand', 'zod'] // force Vite to pre-bundle these ESM modules
   },
@@ -14,5 +13,6 @@ export default defineConfig({
   server: {
     port: 5173,
     open: true
-  }
+  },
+   base: '/electronics-store/',
 })
